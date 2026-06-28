@@ -7,20 +7,22 @@ APlusDentalClinic/
 ├── appointment.html
 ├── contact.html
 │
-├── css/
-│   ├── style.css
-│   └── responsive.css
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── responsive.css
+│   │   └── animations.css
+│   │
+│   ├── js/
+│   │   ├── app.js
+│   │   ├── slider.js
+│   │   ├── booking.js
+│   │   └── gallery.js
+│   │
+│   └── images/
+│       ├── hero.jpg
+│       ├── logo.png
+│       ├── dentist.jpg
+│       └── gallery/
 │
-├── js/
-│   └── app.js
-│
-├── images/
-│   ├── hero.jpg
-│   ├── logo.png
-│   ├── clinic1.jpg
-│   ├── clinic2.jpg
-│   ├── dentist.jpg
-│   └── gallery/
-│
-├── favicon.ico
 └── README.md
