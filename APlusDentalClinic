@@ -1,0 +1,26 @@
+APlusDentalClinic/
+│
+├── index.html
+├── about.html
+├── services.html
+├── gallery.html
+├── appointment.html
+├── contact.html
+│
+├── css/
+│   ├── style.css
+│   └── responsive.css
+│
+├── js/
+│   └── app.js
+│
+├── images/
+│   ├── hero.jpg
+│   ├── logo.png
+│   ├── clinic1.jpg
+│   ├── clinic2.jpg
+│   ├── dentist.jpg
+│   └── gallery/
+│
+├── favicon.ico
+└── README.md
