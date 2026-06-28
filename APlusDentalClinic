@@ -1,6 +1,980 @@
 APlusDentalClinic/
 │
-├── index.html
+├── <!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A+ Dental Clinic | Creating Healthy & Beautiful Smiles</title>
+
+<meta name="description"
+content="A+ Dental Clinic provides quality dental care, braces, fillings, dental cleaning, tooth extraction and preventive dentistry in Santa Cruz, Laguna.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container navbar">
+
+<a href="#" class="logo">
+
+<i class="fa-solid fa-tooth"></i>
+
+<div>
+
+<h2>A+ Dental Clinic</h2>
+
+<span>Healthy • Beautiful • Confident Smiles</span>
+
+</div>
+
+</a>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="services.html">Services</a>
+
+<a href="gallery.html">Gallery</a>
+
+<a href="appointment.html">Appointment</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+<a href="appointment.html" class="book-btn">
+
+Book Now
+
+</a>
+
+</div>
+
+</header>
+
+
+
+<section class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="container hero-content">
+
+<h4>WELCOME TO</h4>
+
+<h1>A+ Dental Clinic</h1>
+
+<p>
+
+Providing modern, gentle, and affordable dental care for families in Santa Cruz, Laguna.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="appointment.html" class="primary-btn">
+
+Book Appointment
+
+</a>
+
+<a href="services.html" class="secondary-btn">
+
+Explore Services
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="quick-info">
+
+<div class="container info-grid">
+
+<div>
+
+<i class="fa-solid fa-tooth"></i>
+
+<h3>Quality Dentistry</h3>
+
+<p>Modern equipment with compassionate care.</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-award"></i>
+
+<h3>Experienced Care</h3>
+
+<p>Professional treatment tailored for every smile.</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-heart"></i>
+
+<h3>Patient Comfort</h3>
+
+<p>Your comfort and safety are always our priority.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="intro">
+
+<div class="container two-column">
+
+<div>
+
+<h2>Luxury Dental Care Designed Around You</h2>
+
+<p>
+
+Whether you're looking for braces, routine cleaning, fillings, or a complete smile makeover, A+ Dental Clinic combines advanced dental care with a comfortable, welcoming environment.
+
+</p>
+
+<a href="about.html" class="primary-btn">
+
+Learn More
+
+</a>
+
+</div>
+
+<div>
+
+<img src="assets/images/clinic.jpg" alt="A+ Dental Clinic">
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="services-preview">
+
+<div class="container">
+
+<h2>Featured Services</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+
+<i class="fa-solid fa-teeth"></i>
+
+<h3>Metal Braces</h3>
+
+<p>Starting package ₱45,000</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-tooth"></i>
+
+<h3>Dental Fillings</h3>
+
+<p>Starts at ₱1,000</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-pump-medical"></i>
+
+<h3>Cleaning</h3>
+
+<p>With Fluoride Treatment</p>
+
+</div>
+
+<div class="service-card">
+
+<i class="fa-solid fa-hand-holding-medical"></i>
+
+<h3>Tooth Extraction</h3>
+
+<p>Gentle and safe procedures</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="cta">
+
+<div class="container">
+
+<h2>Start Your Journey to a Healthier Smile</h2>
+
+<p>
+
+Book your consultation today and let us help you achieve the smile you deserve.
+
+</p>
+
+<a href="appointment.html" class="primary-btn">
+
+Schedule Appointment
+
+</a>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<div class="container footer-grid">
+
+<div>
+
+<h2>A+ Dental Clinic</h2>
+
+<p>
+
+2nd Floor, M. Lo Bldg.<br>
+
+Sitio Bagong Anyo,<br>
+
+Brgy. Pagsawitan,<br>
+
+Santa Cruz, Laguna
+
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="about.html">About</a>
+
+<a href="services.html">Services</a>
+
+<a href="gallery.html">Gallery</a>
+
+<a href="appointment.html">Appointment</a>
+
+</div>
+
+<div>
+
+<h3>Clinic Hours</h3>
+
+<p>By Appointment</p>
+
+<p>Monday - Saturday</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2026 A+ Dental Clinic
+
+</div>
+
+</footer>
+
+
+
+<script src="assets/js/app.js"></script>
+
+</body>
+
+</html>
+/* ==========================================
+   A+ Dental Clinic
+   Luxury Gold Theme
+   Author: ChatGPT
+========================================== */
+
+/* Google Fonts
+   Poppins
+   Playfair Display
+*/
+
+/* ===== RESET ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#FAF8F3;
+
+    color:#2B2B2B;
+
+    overflow-x:hidden;
+
+}
+
+/* ===== VARIABLES ===== */
+
+:root{
+
+    --gold:#C6A769;
+    --gold-dark:#9D7A34;
+    --gold-light:#E5D2A5;
+
+    --white:#FFFFFF;
+
+    --offwhite:#FAF8F3;
+
+    --gray:#6B6B6B;
+
+    --black:#2B2B2B;
+
+    --shadow:
+    0 20px 45px rgba(0,0,0,.08);
+
+    --transition:.35s ease;
+
+}
+
+/* ===== CONTAINER ===== */
+
+.container{
+
+    width:min(90%,1200px);
+
+    margin:auto;
+
+}
+
+/* ==========================
+        NAVIGATION
+========================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:9999;
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(198,167,105,.15);
+
+}
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    text-decoration:none;
+
+}
+
+.logo i{
+
+    color:var(--gold);
+
+    font-size:42px;
+
+}
+
+.logo h2{
+
+    color:var(--black);
+
+    font-size:28px;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.logo span{
+
+    color:var(--gray);
+
+    font-size:13px;
+
+}
+
+nav{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:var(--black);
+
+    font-weight:500;
+
+    transition:var(--transition);
+
+    position:relative;
+
+}
+
+nav a:hover{
+
+    color:var(--gold);
+
+}
+
+nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-6px;
+
+    left:0;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--gold);
+
+    transition:.3s;
+
+}
+
+nav a:hover::after{
+
+    width:100%;
+
+}
+
+/* ==========================
+      BOOK BUTTON
+========================== */
+
+.book-btn{
+
+    text-decoration:none;
+
+    background:linear-gradient(
+        135deg,
+        var(--gold),
+        var(--gold-dark)
+    );
+
+    color:white;
+
+    padding:13px 28px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    box-shadow:
+    0 12px 30px rgba(198,167,105,.35);
+
+}
+
+.book-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================
+          HERO
+========================== */
+
+.hero{
+
+    height:100vh;
+
+    background-image:
+
+    linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.45)
+    ),
+
+    url("../images/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    align-items:center;
+
+    position:relative;
+
+}
+
+.hero-content{
+
+    color:white;
+
+    max-width:700px;
+
+}
+
+.hero-content h4{
+
+    color:var(--gold-light);
+
+    letter-spacing:4px;
+
+    margin-bottom:15px;
+
+}
+
+.hero-content h1{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:72px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.hero-content p{
+
+    font-size:22px;
+
+    margin-bottom:40px;
+
+    opacity:.92;
+
+}
+
+/* ==========================
+      HERO BUTTONS
+========================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.primary-btn{
+
+    background:linear-gradient(
+        135deg,
+        var(--gold),
+        var(--gold-dark)
+    );
+
+    color:white;
+
+    padding:16px 34px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    box-shadow:
+    0 18px 40px rgba(198,167,105,.30);
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.secondary-btn{
+
+    border:2px solid white;
+
+    color:white;
+
+    padding:16px 34px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.secondary-btn:hover{
+
+    background:white;
+
+    color:var(--gold-dark);
+
+}
+
+/* ==========================
+       QUICK INFO
+========================== */
+
+.quick-info{
+
+    margin-top:-70px;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+.info-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.info-grid div{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+}
+
+.info-grid i{
+
+    font-size:48px;
+
+    color:var(--gold);
+
+    margin-bottom:20px;
+
+}
+
+.info-grid h3{
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================
+         INTRO
+========================== */
+
+.intro{
+
+    padding:120px 0;
+
+}
+
+.two-column{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+.two-column img{
+
+    width:100%;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.two-column h2{
+
+    font-size:46px;
+
+    margin-bottom:25px;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.two-column p{
+
+    margin-bottom:35px;
+
+    color:var(--gray);
+
+}
+
+/* ==========================
+      SERVICES
+========================== */
+
+.services-preview{
+
+    background:white;
+
+    padding:110px 0;
+
+}
+
+.services-preview h2{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+    font-size:44px;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.service-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.service-card{
+
+    background:var(--offwhite);
+
+    padding:45px 30px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    transition:.35s;
+
+    border:1px solid rgba(198,167,105,.15);
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow);
+
+}
+
+.service-card i{
+
+    font-size:52px;
+
+    color:var(--gold);
+
+    margin-bottom:20px;
+
+}
+
+.service-card h3{
+
+    margin-bottom:12px;
+
+}
+
+/* ==========================
+           CTA
+========================== */
+
+.cta{
+
+    background:linear-gradient(
+        135deg,
+        var(--gold),
+        var(--gold-dark)
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:100px 20px;
+
+}
+
+.cta h2{
+
+    font-size:48px;
+
+    margin-bottom:20px;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.cta p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================
+         FOOTER
+========================== */
+
+footer{
+
+    background:#1F1F1F;
+
+    color:white;
+
+    padding:70px 0 30px;
+
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr;
+
+    gap:50px;
+
+}
+
+.footer-grid h2,
+.footer-grid h3{
+
+    color:var(--gold-light);
+
+    margin-bottom:20px;
+
+}
+
+.footer-grid a{
+
+    display:block;
+
+    color:#ddd;
+
+    margin-bottom:12px;
+
+    text-decoration:none;
+
+}
+
+.footer-grid a:hover{
+
+    color:var(--gold-light);
+
+}
+
+.copyright{
+
+    text-align:center;
+
+    margin-top:50px;
+
+    color:#999;
+
+}
 ├── about.html
 ├── services.html
 ├── gallery.html
